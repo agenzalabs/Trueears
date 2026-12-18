@@ -1,6 +1,6 @@
 # Tauri Commands Reference
 
-This document deTrueearss all Tauri commands exposed from the Rust backend to the frontend.
+This document describes all Tauri commands exposed from the Rust backend to the frontend.
 
 ## Overview
 
@@ -159,7 +159,7 @@ await invoke('open_settings_window');
 
 ### `transcription_complete`
 
-Pastes tranTrueearsd text into the active application.
+Pastes transcribed text into the active application.
 
 ```typescript
 await invoke('transcription_complete', { text: 'Hello world!' });

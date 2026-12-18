@@ -41,7 +41,7 @@ API keys are stored via the Tauri Store plugin in a `settings.json` file in the 
 
 ### Is my voice data sent anywhere besides Groq?
 
-No. Voice data is only sent to Groq's Whisper API for transcription. If you enable LLM post-processing, the tranTrueearsd *text* (not audio) is sent to Groq's chat API for formatting.
+No. Voice data is only sent to Groq's Whisper API for transcription. If you enable LLM post-processing, the transcribed *text* (not audio) is sent to Groq's chat API for formatting.
 
 ### Can I use Trueears offline?
 

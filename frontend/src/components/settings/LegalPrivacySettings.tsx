@@ -62,7 +62,7 @@ export const LegalPrivacySettings: React.FC<LegalPrivacySettingsProps> = ({ them
                 <h4 className={`font-medium ${isDark ? 'text-gray-100' : 'text-gray-900'}`}>User Responsibilities</h4>
                 <ul className="list-disc pl-5 space-y-1">
                   <li>Use the App only for lawful purposes</li>
-                  <li>Not use the App to tranTrueears content that violates others' rights</li>
+                  <li>Not use the App to transcribe content that violates others' rights</li>
                   <li>Provide your own API keys for speech-to-text services</li>
                   <li>Keep your API keys secure and confidential</li>
                 </ul>

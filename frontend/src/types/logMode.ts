@@ -239,7 +239,7 @@ export interface ILogModeService {
   addAppMapping(appIdentifier: string, appDisplayName: string, filePath: string): Promise<AppLogMapping>;
 
   /**
-   * SubTrueears to configuration changes.
+   * Subscribe to configuration changes.
    */
   onConfigChange(callback: (config: LogModeConfig) => void): () => void;
 

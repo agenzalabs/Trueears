@@ -107,7 +107,7 @@ export class LogModeService implements ILogModeService {
   }
 
   /**
-   * SubTrueears to configuration changes.
+   * Subscribe to configuration changes.
    */
   onConfigChange(callback: ConfigListener): () => void {
     listeners.add(callback);

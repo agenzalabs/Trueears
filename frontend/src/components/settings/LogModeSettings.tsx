@@ -36,12 +36,12 @@ export const LogModeSettings: React.FC<LogModeSettingsProps> = ({ isDark }) => {
     };
     loadConfig();
 
-    // SubTrueears to cross-window changes
-    const unsubTrueears = logModeService.onConfigChange(() => {
+    // Subscribe to cross-window changes
+    const unsubscribe = logModeService.onConfigChange(() => {
       loadConfig();
     });
 
-    return () => unsubTrueears();
+    return () => unsubscribe();
   }, []);
 
   // Save config helper
