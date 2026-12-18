@@ -2,11 +2,11 @@
  * Component tests for LegalPrivacySettings
  */
 
-import { deTrueears, it, expect } from 'vitest';
+import { describe, it, expect } from 'vitest';
 import { render, screen, fireEvent } from '@testing-library/react';
 import { LegalPrivacySettings } from '../../src/components/settings/LegalPrivacySettings';
 
-deTrueears('LegalPrivacySettings', () => {
+describe('LegalPrivacySettings', () => {
   it('renders sections', () => {
     render(<LegalPrivacySettings theme="light" />);
 

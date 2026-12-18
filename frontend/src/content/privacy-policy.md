@@ -29,7 +29,7 @@ Trueears is committed to protecting your privacy. This Privacy Policy explains w
 
 **What we collect:** The App detects which application window is currently active to provide context-aware features.
 
-**How we use it:** This helps the App paste tranTrueearsd text into the correct application.
+**How we use it:** This helps the App paste transcribed text into the correct application.
 
 **Storage:** Active window information is temporarily cached during your session and not persisted.
 

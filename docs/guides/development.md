@@ -32,7 +32,6 @@ Trueears/
 ├── auth-server/        # Standalone auth server
 │   ├── src/
 │   └── migrations/
-├── specs/              # Feature specifications (SDD workflow)
 └── docs/               # Documentation
 ```
 
@@ -95,7 +94,7 @@ export function useAudioRecorder() {
 ```rust
 // Good: Result type, input validation
 #[tauri::command]
-async fn tranTrueears_audio(audio_data: Vec<u8>) -> Result<String, String> {
+async fn transcribe_audio(audio_data: Vec<u8>) -> Result<String, String> {
     if audio_data.is_empty() {
         return Err("Empty audio data".to_string());
     }
@@ -104,7 +103,7 @@ async fn tranTrueears_audio(audio_data: Vec<u8>) -> Result<String, String> {
 
 // Bad: Panics on error
 #[tauri::command]
-fn tranTrueears_audio(audio_data: Vec<u8>) -> String {
+fn transcribe_audio(audio_data: Vec<u8>) -> String {
     assert!(!audio_data.is_empty()); // Will panic!
     // ...
 }
@@ -194,4 +193,3 @@ docs(readme): update installation instructions
 
 - [Architecture Overview](../architecture/overview.md)
 - [Deployment Guide](./deployment.md)
-- [Constitution](../../.specify/memory/constitution.md) - Project principles

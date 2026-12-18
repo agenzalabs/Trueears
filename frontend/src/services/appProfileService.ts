@@ -85,7 +85,7 @@ function notifyListeners(): void {
 }
 
 export class AppProfileService {
-  static subTrueears(cb: ProfilesListener): () => void {
+  static subscribe(cb: ProfilesListener): () => void {
     listeners.add(cb);
     return () => listeners.delete(cb);
   }

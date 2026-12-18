@@ -56,7 +56,7 @@ Settings are saved automatically.
 2. Press `Ctrl+Shift+K` to start recording
 3. Speak your text
 4. Press `Ctrl+Shift+K` again to stop
-5. Text is automatically tranTrueearsd and pasted
+5. Text is automatically transcribed and pasted
 
 ## Recording Modes
 

@@ -73,7 +73,7 @@ export function useAudioRecorder() {
 ```rust
 // Good
 #[tauri::command]
-async fn tranTrueears_audio(audio_data: Vec<u8>) -> Result<String, String> {
+async fn transcribe_audio(audio_data: Vec<u8>) -> Result<String, String> {
     if audio_data.is_empty() {
         return Err("Empty audio data".to_string());
     }
@@ -82,7 +82,7 @@ async fn tranTrueears_audio(audio_data: Vec<u8>) -> Result<String, String> {
 
 // Avoid
 #[tauri::command]
-fn tranTrueears_audio(audio_data: Vec<u8>) -> String {
+fn transcribe_audio(audio_data: Vec<u8>) -> String {
     assert!(!audio_data.is_empty()); // Will panic!
     // ...
 }
@@ -252,23 +252,14 @@ Trueears/
 │   │   └── window.rs
 │   └── tauri.conf.json
 ├── auth-server/        # OAuth server
-├── docs/               # Documentation
-└── specs/              # Feature specifications
+└── docs/               # Documentation
 ```
 
 ---
 
-## Spec-Driven Development
+## Proposing a Feature
 
-Trueears follows a spec-driven development workflow:
-
-1. **Specification** (`specs/<feature>/spec.md`) - Define requirements
-2. **Plan** (`specs/<feature>/plan.md`) - Architecture decisions
-3. **Tasks** (`specs/<feature>/tasks.md`) - Implementation tasks
-4. **Implementation** - Write code with tests
-5. **Review** - PR and code review
-
-For new features, consider starting with a spec to align on requirements.
+For a new feature, open an issue first that describes the problem and the change you have in mind, so we can agree on the approach before you write code.
 
 ---
 

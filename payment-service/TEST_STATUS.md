@@ -160,7 +160,7 @@ Look for:
 ### Start Everything
 ```bash
 # Terminal 1: Payment Service
-cd ~/Desktop/code/side-hustle/Scribe/payment-service
+cd payment-service  # from the repo root
 cargo run
 ```
 

@@ -4,6 +4,8 @@ All notable changes to Trueears will be documented in this file.
 
 ## [Unreleased]
 
+Release notes for 0.3.1 and later are on [GitHub Releases](https://github.com/agenzalabs/Trueears/releases). This file keeps the history up to 0.3.0.
+
 ## [0.3.0] - 2026-03-23
 
 ### Added

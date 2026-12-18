@@ -14,6 +14,10 @@ interface AccountSectionProps {
     refreshAuthState: () => Promise<void>;
 }
 
+// Trueears is free with your own Groq key, so the upgrade card stays hidden
+// until there is a paid plan to sell.
+const SHOW_PAID_PLANS = false;
+
 export const AccountSection: React.FC<AccountSectionProps> = ({
     theme,
     isAuthenticated,
@@ -194,7 +198,7 @@ export const AccountSection: React.FC<AccountSectionProps> = ({
                                     Sign in to <span className="text-emerald-500">Trueears</span>
                                 </h3>
                                 <p className={`text-sm leading-relaxed ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>
-                                    Sync your settings across devices and unlock premium features.
+                                    Sign in to your Trueears account.
                                 </p>
                             </div>
 
@@ -332,7 +336,7 @@ export const AccountSection: React.FC<AccountSectionProps> = ({
                     </div>
                 </div>
 
-                {hasActivePro ? (
+                {SHOW_PAID_PLANS && (hasActivePro ? (
                     <div className={`relative overflow-hidden rounded-2xl border ${isDark ? 'bg-[#1a1a1a] border-emerald-500/40' : 'bg-white border-emerald-300'}`}>
                         <div className={`absolute inset-0 ${isDark ? 'bg-gradient-to-br from-emerald-900/20 via-transparent to-emerald-900/10' : 'bg-gradient-to-br from-emerald-50 via-transparent to-emerald-100/60'}`} />
                         <div className="relative p-8">
@@ -426,7 +430,7 @@ export const AccountSection: React.FC<AccountSectionProps> = ({
                             </div>
                         </div>
                     </div>
-                )}
+                ))}
             </div>
         );
     };
