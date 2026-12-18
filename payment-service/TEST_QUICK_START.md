@@ -6,19 +6,19 @@
 
 **Terminal 1**: Payment Service
 ```bash
-cd ~/Desktop/code/side-hustle/Scribe/payment-service
+cd payment-service  # from the repo root
 cargo run
 ```
 
 **Terminal 2**: Auth Server  
 ```bash
-cd ~/Desktop/code/side-hustle/Scribe/auth-server
+cd auth-server  # from the repo root
 cargo run
 ```
 
 **Terminal 3**: Desktop App
 ```bash
-cd ~/Desktop/code/side-hustle/Scribe
+# from the repo root
 npm run dev
 ```
 

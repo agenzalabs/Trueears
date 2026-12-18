@@ -104,14 +104,6 @@ export const StepSuccess: React.FC<StepProps> = ({ onNext }) => {
               </div>
               Settings synced to your account
             </li>
-            <li className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center flex-shrink-0">
-                <svg className="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
-                </svg>
-              </div>
-              Upgrade anytime from Settings → Account
-            </li>
           </ul>
         </div>
 

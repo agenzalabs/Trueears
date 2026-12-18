@@ -14,7 +14,7 @@
 ### Step 1: Open Terminal in Project
 
 ```bash
-cd ~/Desktop/code/side-hustle/Scribe/payment-service
+cd payment-service  # from the repo root
 ```
 
 ### Step 2: Run the Service
@@ -101,7 +101,7 @@ See `DEVELOPMENT.md` for the full TDD roadmap.
 
 Make sure you're in the right directory:
 ```bash
-cd ~/Desktop/code/side-hustle/Scribe/payment-service
+cd payment-service  # from the repo root
 cargo run
 ```
 
