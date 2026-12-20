@@ -5,7 +5,7 @@
 ### Step 1: Open the Test UI
 
 ```bash
-cd ~/Desktop/code/side-hustle/Scribe/payment-service
+cd payment-service  # from the repo root
 
 # Open in your default browser
 xdg-open test-ui.html
@@ -17,7 +17,7 @@ xdg-open test-ui.html
 
 ```bash
 # In another terminal
-cd ~/Desktop/code/side-hustle/Scribe/payment-service
+cd payment-service  # from the repo root
 cargo run
 ```
 

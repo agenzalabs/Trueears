@@ -15,7 +15,7 @@ Trueears is a desktop dictation application that converts your speech to text. T
 
 You agree to:
 - Use the App only for lawful purposes
-- Not use the App to tranTrueears content that violates others' rights
+- Not use the App to transcribe content that violates others' rights
 - Provide your own API keys for speech-to-text services
 - Keep your API keys secure and confidential
 - Not attempt to reverse engineer or modify the App

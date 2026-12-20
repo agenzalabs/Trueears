@@ -11,7 +11,7 @@ export class GroqService {
     return 'recording.webm';
   }
 
-  static async tranTrueears(audioBlob: Blob, apiKey: string, model: string, language?: string): Promise<string> {
+  static async transcribe(audioBlob: Blob, apiKey: string, model: string, language?: string): Promise<string> {
     const formData = new FormData();
     // Groq accepts m4a, mp3, webm, mp4, mpga, wav, mpeg
     formData.append('file', audioBlob, this.getAudioFilename(audioBlob));

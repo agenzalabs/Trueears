@@ -72,6 +72,10 @@ Thumbs.db
 # Local AI/tooling config
 /.claude
 /.codex
+/.specify
+/history
+/specs
+/skills-lock.json
 
 # Migration files
 MIGRATION_SUMMARY.md

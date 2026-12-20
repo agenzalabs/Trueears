@@ -829,7 +829,7 @@ export const AppProfilesSettings: React.FC<AppProfilesSettingsProps> = ({ theme 
 
   // Keep UI in sync when profiles change (including changes from another window)
   useEffect(() => {
-    const unsubTrueears = AppProfileService.subTrueears(() => {
+    const unsubscribe = AppProfileService.subscribe(() => {
       loadProfiles();
     });
     // Also listen for backend store updates (cross-window)
@@ -839,7 +839,7 @@ export const AppProfilesSettings: React.FC<AppProfilesSettingsProps> = ({ theme 
     }).then(u => { unlisten = u; }).catch(() => {});
 
     return () => {
-      unsubTrueears();
+      unsubscribe();
       unlisten?.();
     };
   }, []);
